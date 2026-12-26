@@ -39,3 +39,7 @@
 - 作り方：`python3 scripts/nakayama_crawl.py 保存先フォルダ data/nakayama_turf_rides_2024_2026.csv 202401 202612`
   - 取得したページそのもの（約800ページ）は、容量が大きいためリポジトリには入れていません。
 - 騎手の枠別集計：`python3 scripts/jockey_gate_stats.py data/nakayama_turf_rides_2024_2026.csv [最低距離]`
+
+## 12月26日の馬場とレース結果
+
+- `jra/day/1226/`：中山の馬場情報（`cushion.raw`＝クッション値、`moist.raw`＝含水率。他場の値も含む）と、12/26の中山の芝レースの結果ページ（`r*.raw`）です。
