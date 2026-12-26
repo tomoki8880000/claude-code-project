@@ -51,3 +51,4 @@
 - `nakayama_turf_corners_2024_2026.csv`：中山芝622レースの全馬の通過順・時計・上がりです（人気は含みません）。
 - 作り方は `scripts/cushion_build.py`、検証は `scripts/cushion_analysis.py [最低距離]` です。
 - 「前で回る力」の重みの推定は `scripts/style_weight.py`、点への換算と順位は `scripts/style_points.py` です（numpyが必要）。
+- 全項目の重みの推定は `scripts/all_weights.py [最低距離] [反復回数]`、騎手の切り分けと順位は `scripts/final_rank.py` です。通過順のCSVには、騎手と性齢の列を加えました。

@@ -43,11 +43,11 @@ for f in sorted(glob.glob(R + '/pw01sde1006*') + glob.glob('data/jra/day/1226/r*
     rows = []
     for r in re.findall(r'(?s)<tr>(.*?)</tr>', t[i:t.find('</tbody>', i)]):
         g = lambda k: cl((re.search(r'(?s)<td class="' + k + r'"[^>]*>(.*?)</td>', r) or [0, ''])[1])
-        rows.append([g('place'), re.sub('ブリンカー着用', '', g('horse')).strip(), (re.search(r'alt="枠(\d)', r) or [0, ''])[1], g('num'), '-'.join(re.findall(r'通過順位">(\d+)', r)), g('time'), g('f_time')])
+        rows.append([g('place'), re.sub('ブリンカー着用', '', g('horse')).strip(), (re.search(r'alt="枠(\d)', r) or [0, ''])[1], g('num'), '-'.join(re.findall(r'通過順位">(\d+)', r)), g('time'), g('f_time'), re.sub(r'[\s▲△☆★◇]', '', N(g('jockey'))), g('age')])
     for x in rows: out.append([date, rno, dist, going, cu.get(date, ''), len([z for z in rows if z[4]])] + x)
 w = csv.writer(open('data/nakayama_cushion_2024_2026.csv', 'w', newline='', encoding='utf-8')); w.writerow(['date', 'cushion'])
 rd = {x[0] for x in out}
 for d in sorted(rd): w.writerow([d, cu.get(d, '')])
 w = csv.writer(open('data/nakayama_turf_corners_2024_2026.csv', 'w', newline='', encoding='utf-8'))
-w.writerow(['date', 'race_no', 'distance', 'going', 'cushion', 'field', 'place', 'horse', 'waku', 'num', 'corner', 'time', 'f_time']); w.writerows(out)
+w.writerow(['date', 'race_no', 'distance', 'going', 'cushion', 'field', 'place', 'horse', 'waku', 'num', 'corner', 'time', 'f_time', 'jockey', 'age']); w.writerows(out)
 print('days', len(rd), 'no cushion', sorted(d for d in rd if d not in cu), 'races', len({(x[0], x[1]) for x in out}), 'bad', [os.path.basename(x) for x in bad])
