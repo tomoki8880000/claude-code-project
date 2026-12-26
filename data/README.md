@@ -50,3 +50,4 @@
 - `nakayama_cushion_2024_2026.csv`：中山の開催日ごとの朝のクッション値です。
 - `nakayama_turf_corners_2024_2026.csv`：中山芝622レースの全馬の通過順・時計・上がりです（人気は含みません）。
 - 作り方は `scripts/cushion_build.py`、検証は `scripts/cushion_analysis.py [最低距離]` です。
+- 「前で回る力」の重みの推定は `scripts/style_weight.py`、点への換算と順位は `scripts/style_points.py` です（numpyが必要）。
