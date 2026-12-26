@@ -60,3 +60,4 @@
 - 作り方：`scripts/all_crawl.py`（収集）→ `scripts/all_build.py`（CSV作成）。検証は `scripts/stamina.py`、今年の16頭は `scripts/stamina_now.py` です。
 - `pattern_probs_late.csv` と `pattern_combos_late.csv`：③最後の伸びを入れた、パターン別の割合と全組み合わせです（`scripts/pattern_rank_late.py`）。
 - `pattern_trios_late.csv`：上の割合を、着順を問わない3頭の組み合わせにまとめたものです（`scripts/combo_tables.py`）。
+- `arima_pace_2016_2025.csv`：過去10年の有馬記念の200mごとのタイムと、上位3頭のコーナー通過順位です（`scripts/arima_pace.py`）。
