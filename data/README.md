@@ -43,3 +43,10 @@
 ## 12月26日の馬場とレース結果
 
 - `jra/day/1226/`：中山の馬場情報（`cushion.raw`＝クッション値、`moist.raw`＝含水率。他場の値も含む）と、12/26の中山の芝レースの結果ページ（`r*.raw`）です。
+
+## クッション値と展開の検証
+
+- `jra/cushion/`：JRA「馬場情報アーカイブ」中山のPDFを文字にしたもの（年_開催回）です。
+- `nakayama_cushion_2024_2026.csv`：中山の開催日ごとの朝のクッション値です。
+- `nakayama_turf_corners_2024_2026.csv`：中山芝622レースの全馬の通過順・時計・上がりです（人気は含みません）。
+- 作り方は `scripts/cushion_build.py`、検証は `scripts/cushion_analysis.py [最低距離]` です。
