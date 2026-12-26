@@ -58,3 +58,4 @@
 
 - `jra_turf_1800plus_2024_2026.csv`：JRA全場の芝1800m以上（障害を除く）2,565レースの全馬の成績です（2024年1月〜2026年12月26日、人気は含みません）。元のページは容量が大きいため入れていません。
 - 作り方：`scripts/all_crawl.py`（収集）→ `scripts/all_build.py`（CSV作成）。検証は `scripts/stamina.py`、今年の16頭は `scripts/stamina_now.py` です。
+- `pattern_probs_late.csv` と `pattern_combos_late.csv`：③最後の伸びを入れた、パターン別の割合と全組み合わせです（`scripts/pattern_rank_late.py`）。
