@@ -53,3 +53,8 @@
 - 「前で回る力」の重みの推定は `scripts/style_weight.py`、点への換算と順位は `scripts/style_points.py` です（numpyが必要）。
 - 全項目の重みの推定は `scripts/all_weights.py [最低距離] [反復回数]`、騎手の切り分けと順位は `scripts/final_rank.py` です。通過順のCSVには、騎手と性齢の列を加えました。
 - `pattern_probs.csv` と `pattern_combos_measured.csv`：測った重みによる、パターン別の各馬の割合と、全組み合わせの割合です（`scripts/pattern_rank.py`）。
+
+## スタミナの検証（JRA全場）
+
+- `jra_turf_1800plus_2024_2026.csv`：JRA全場の芝1800m以上（障害を除く）2,565レースの全馬の成績です（2024年1月〜2026年12月26日、人気は含みません）。元のページは容量が大きいため入れていません。
+- 作り方：`scripts/all_crawl.py`（収集）→ `scripts/all_build.py`（CSV作成）。検証は `scripts/stamina.py`、今年の16頭は `scripts/stamina_now.py` です。
