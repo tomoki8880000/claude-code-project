@@ -32,3 +32,10 @@
 
 - `arima_rides_2016_2025.csv`：2016〜2025年の有馬記念の全160騎乗です。列は、年・着順・馬番・馬名・性齢・斤量・騎手・通過順・上り・単勝人気です。通過順は2018年以降のみ入っています。
 - 作り方：`python3 scripts/arima_jockeys.py data/jra/a > data/arima_rides_2016_2025.csv`
+
+## 中山芝の全騎乗（2024〜2026年）
+
+- `nakayama_turf_rides_2024_2026.csv`：2024年1月〜2026年12月20日の中山の芝レース（障害を除く）610レース、8,523騎乗です。列は、日付・レース番号・レース名・距離・馬場・頭数・着順・枠・馬番・馬名・騎手・単勝人気です。
+- 作り方：`python3 scripts/nakayama_crawl.py 保存先フォルダ data/nakayama_turf_rides_2024_2026.csv 202401 202612`
+  - 取得したページそのもの（約800ページ）は、容量が大きいためリポジトリには入れていません。
+- 騎手の枠別集計：`python3 scripts/jockey_gate_stats.py data/nakayama_turf_rides_2024_2026.csv [最低距離]`
