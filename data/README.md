@@ -62,3 +62,4 @@
 - `pattern_trios_late.csv`：上の割合を、着順を問わない3頭の組み合わせにまとめたものです（`scripts/combo_tables.py`）。
 - `arima_pace_2016_2025.csv`：過去10年の有馬記念の200mごとのタイムと、上位3頭のコーナー通過順位です（`scripts/arima_pace.py`）。
 - `jra_turf_laps_2024_2026.csv`：JRA全場の芝1800m以上2,565レースの200mごとのタイムです（`scripts/laps_build.py`）。ペース予想は `scripts/pace_model.py` と `scripts/pace_patterns.py` です。
+- `jra_cushion_all.csv`：JRA全10場のクッション値と、芝の4コーナーの含水率です（2024〜2026年と、2020〜2023年の5回中山）。元はJRA「馬場情報アーカイブ」のPDFで、文字にしたものが `jra/cushion_all/` にあります。作り方は `scripts/cushion_all_build.py`、分析は `scripts/cushion_shape.py` です。
