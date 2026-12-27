@@ -70,3 +70,4 @@
 - `jra_turf_race_names_2024_2026.csv`：芝1800m以上のレース名（2024〜2026年）。同じ重賞を年ごとに比べるために使います。
 - `../scripts/postmortem.py`（37章）、`fix_test.py`・`pace_both.py`（38章）：外れた原因と、直し方の検証です。
 - `reverse_search.csv`：項目と学習レースを変えた4,352通りの見方で、2026年の成績と1-15-2の順位を測った結果です（39章、`../scripts/reverse_search.py`・`reverse_check.py`）。
+- `../scripts/hint_test.py`・`wet_first.py`（40章）：的中した側の根拠を過去のレースで確かめる計算です。
