@@ -66,3 +66,4 @@
 - `integrated_probs.csv` と `integrated_trios.csv`：ペース予想とクッション値を組み込んだ割合と3頭の組み合わせです（`scripts/integrated_rank.py`）。検証では29章の順位より当たらなかったため、参考用です。
 - `today_probs.csv`：12/27朝の馬場（稍重・クッション値8.9）での割合です（`scripts/rank_today.py`）。
 - `jra/day/1227/`：12/27のJRAの馬場情報（クッション値・含水率・馬場概要）と、9時30分時点の開催ページです。
+- `jra/day/1227/arima_denma_1430.raw` ほか：12/27 14時30分ごろの有馬記念の出馬表（馬体重）、開催ページ、当日の芝レース（3R・6R・9R）の結果です。
