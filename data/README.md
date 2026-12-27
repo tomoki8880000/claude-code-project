@@ -64,3 +64,5 @@
 - `jra_turf_laps_2024_2026.csv`：JRA全場の芝1800m以上2,565レースの200mごとのタイムです（`scripts/laps_build.py`）。ペース予想は `scripts/pace_model.py` と `scripts/pace_patterns.py` です。
 - `jra_cushion_all.csv`：JRA全10場のクッション値と、芝の4コーナーの含水率です（2024〜2026年と、2020〜2023年の5回中山）。元はJRA「馬場情報アーカイブ」のPDFで、文字にしたものが `jra/cushion_all/` にあります。作り方は `scripts/cushion_all_build.py`、分析は `scripts/cushion_shape.py` です。
 - `integrated_probs.csv` と `integrated_trios.csv`：ペース予想とクッション値を組み込んだ割合と3頭の組み合わせです（`scripts/integrated_rank.py`）。検証では29章の順位より当たらなかったため、参考用です。
+- `today_probs.csv`：12/27朝の馬場（稍重・クッション値8.9）での割合です（`scripts/rank_today.py`）。
+- `jra/day/1227/`：12/27のJRAの馬場情報（クッション値・含水率・馬場概要）と、9時30分時点の開催ページです。
