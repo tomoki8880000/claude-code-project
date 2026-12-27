@@ -71,3 +71,4 @@
 - `../scripts/postmortem.py`（37章）、`fix_test.py`・`pace_both.py`（38章）：外れた原因と、直し方の検証です。
 - `reverse_search.csv`：項目と学習レースを変えた4,352通りの見方で、2026年の成績と1-15-2の順位を測った結果です（39章、`../scripts/reverse_search.py`・`reverse_check.py`）。
 - `../scripts/hint_test.py`・`wet_first.py`（40章）：的中した側の根拠を過去のレースで確かめる計算です。
+- `arima_card_2026.csv`：`../scripts/predict.py` の動作確認に使う出馬表の例です。`../templates/` に空のひな形があります。必要なレース数は `../scripts/need_test.py` で測りました。
