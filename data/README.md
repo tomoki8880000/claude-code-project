@@ -69,3 +69,4 @@
 - `jra/day/1227/arima_denma_1430.raw` ほか：12/27 14時30分ごろの有馬記念の出馬表（馬体重）、開催ページ、当日の芝レース（3R・6R・9R）の結果です。
 - `jra_turf_race_names_2024_2026.csv`：芝1800m以上のレース名（2024〜2026年）。同じ重賞を年ごとに比べるために使います。
 - `../scripts/postmortem.py`（37章）、`fix_test.py`・`pace_both.py`（38章）：外れた原因と、直し方の検証です。
+- `reverse_search.csv`：項目と学習レースを変えた4,352通りの見方で、2026年の成績と1-15-2の順位を測った結果です（39章、`../scripts/reverse_search.py`・`reverse_check.py`）。
